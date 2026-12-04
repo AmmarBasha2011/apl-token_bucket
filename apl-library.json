@@ -1,0 +1,20 @@
+{
+  "name": "token_bucket",
+  "package": "token_bucket",
+  "version": "1.0.0",
+  "title": "مكتبة token_bucket — مكتبة token_bucket للغة APL للغة APL",
+  "description": "مكتبة token_bucket للغة APL. كلمات عربية للغة APL تلف حزمة token_bucket.",
+  "entry": "token_bucket_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "token_bucket"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "token_bucket"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-token_bucket"
+}
