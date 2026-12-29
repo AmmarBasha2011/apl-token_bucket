@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة token_bucket للغة APL
 
 مكتبة token_bucket للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `token_bucket`.
